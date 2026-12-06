@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3ddc97&height=180&section=header&text=Mykola%20Harazdii&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer&descAlignY=58&descSize=18" width="100%" alt="Mykola Harazdii" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3ddc97&height=180&section=header&text=Nicholas&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer&descAlignY=58&descSize=18" width="100%" alt="Nicholas" />
 
 <p align="center">
   <a href="https://github.com/harazd1">
@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-Hi, I'm **Mykola** (Nicholas), a full-stack developer from Ukraine 🇺🇦. I like building things people actually use: fast websites, smart bots and mobile apps, with a solid TypeScript backend behind them.
+Hi, I'm **Nicholas**, a full-stack developer from Ukraine 🇺🇦. I like building things people actually use: fast websites, smart bots and mobile apps, with a solid TypeScript backend behind them.
 
 - 🌐 **Websites:** mobile-first sites and online stores on WordPress, Elementor and WooCommerce
 - 🤖 **Bots:** Telegram bots and AI chatbots for bookings, orders and leads, trained on custom content, with Telegram Mini Apps and payments
